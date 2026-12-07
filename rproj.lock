@@ -11,27 +11,877 @@ metadata = "https://ppm.r-pkg.org"
 [[targets]]
 r_version = "4.6.1"
 platform = "aarch64-apple-darwin"
-direct_dependencies = []
 bioc-version = "3.23"
-packages = []
+
+[[targets.direct_dependencies]]
+name = "gha"
+constraint = "*"
+
+[[targets.direct_dependencies]]
+name = "httr2"
+constraint = "*"
+
+[[targets.direct_dependencies]]
+name = "jsonlite"
+constraint = "*"
+
+[[targets.direct_dependencies]]
+name = "nanoparquet"
+constraint = ">= 0.3.1"
+
+[[targets.packages]]
+package = "openssl"
+version = "2.6.0"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = ["askpass"]
+sources = ["https://p3m.dev/cran/2026-11-18/bin/macosx/sonoma-arm64/contrib/4.6/openssl_2.6.0.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/openssl_2.6.0-dc1b58d2.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "5c94c361bca1aece2ba88518042617fd501dc8e5e3da72503a3cef3251cee1a8" }
+
+[[targets.packages]]
+package = "gha"
+version = "0.0.0.9000"
+binary = false
+platform = "source"
+dependencies = [
+    "rlang",
+    "glue",
+]
+sources = ["git+https://github.com/r-lib/gha.git#commit=def58a70c6698cdade0ad8b2c8e8a95836973834"]
+target = "git/github/r-lib/gha/def58a70c6698cdade0ad8b2c8e8a95836973834"
+groups = ["main"]
+metadata = { RemoteHost = "github.com", RemoteRepo = "r-lib/gha", RemoteSha = "def58a70c6698cdade0ad8b2c8e8a95836973834", RemoteType = "github", RemoteUrl = "https://github.com/r-lib/gha.git", RemoteUsername = "r-lib" }
+
+[[targets.packages]]
+package = "glue"
+version = "1.8.1"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-04-18/bin/macosx/sonoma-arm64/contrib/4.6/glue_1.8.1.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/glue_1.8.1-c40aadfc.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "1c55905d3efc3d5c199ceb0bd12218e97f0d4c64df6038ff41ecef415478a122" }
+
+[[targets.packages]]
+package = "withr"
+version = "3.0.3"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-06-20/bin/macosx/sonoma-arm64/contrib/4.6/withr_3.0.3.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/withr_3.0.3-937174ff.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "d86c6454164fc85678bfc85e2a6cce42f7461d45fa9a87de71f376e7956c991e" }
+
+[[targets.packages]]
+package = "cli"
+version = "3.6.6"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-04-10/bin/macosx/sonoma-arm64/contrib/4.6/cli_3.6.6.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/cli_3.6.6-20e4b277.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "b2b58d6dd82f5798b335e39c00591686a01fd3e94399ef898e146173e36f18f9" }
+
+[[targets.packages]]
+package = "askpass"
+version = "1.2.1"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = ["sys"]
+sources = ["https://p3m.dev/cran/2024-10-05/bin/macosx/sonoma-arm64/contrib/4.6/askpass_1.2.1.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/askpass_1.2.1-8ea2713a.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "6c2106a74c44a748f2cea795d9686e27a0058a90debcfd8558b62b06aec0c7dd" }
+
+[[targets.packages]]
+package = "rlang"
+version = "1.3.0"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-07-06/bin/macosx/sonoma-arm64/contrib/4.6/rlang_1.3.0.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/rlang_1.3.0-cd54cc8f.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "80aa537d49e72265f443a15e8936128af583caa5e572086518b503cbf064279c" }
+
+[[targets.packages]]
+package = "httr2"
+version = "1.3.0"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = [
+    "openssl",
+    "glue",
+    "curl",
+    "lifecycle",
+    "withr",
+    "cli",
+    "R6",
+    "rlang",
+    "magrittr",
+    "vctrs",
+]
+sources = ["https://p3m.dev/cran/2026-07-14/bin/macosx/sonoma-arm64/contrib/4.6/httr2_1.3.0.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/httr2_1.3.0-6448916c.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "031990311482479da4bb910369606c73bb2b2456b8b8c1ab877ad8fbb0703c75" }
+
+[[targets.packages]]
+package = "sys"
+version = "3.4.3"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = []
+sources = ["https://p3m.dev/cran/2024-10-05/bin/macosx/sonoma-arm64/contrib/4.6/sys_3.4.3.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/sys_3.4.3-0a5e210c.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "051e7332e3074db826efef9059067721864f9d70adc55bbcae3a72e5ae83913a" }
+
+[[targets.packages]]
+package = "nanoparquet"
+version = "0.5.2"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-09-17/bin/macosx/sonoma-arm64/contrib/4.6/nanoparquet_0.5.2.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/nanoparquet_0.5.2-1b7b2120.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "c9a462cf175f88a02c507e9b53a0c41be0a9c27cd71b3e7cddc61858541094b0" }
+
+[[targets.packages]]
+package = "lifecycle"
+version = "1.0.5"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = [
+    "rlang",
+    "cli",
+]
+sources = ["https://p3m.dev/cran/2026-01-09/bin/macosx/sonoma-arm64/contrib/4.6/lifecycle_1.0.5.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/lifecycle_1.0.5-fbf429a7.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "61841e3e6edba056a88355a3f1d6698ab8d5d9cb3c05f2af0ec5a44ab516f8ee" }
+
+[[targets.packages]]
+package = "curl"
+version = "8.2.0"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-11-24/bin/macosx/sonoma-arm64/contrib/4.6/curl_8.2.0.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/curl_8.2.0-212aa891.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "9e62dcbb9b9f2a3b1e0df798ce1de83e7c3d05c52d77fa0afa1b0d780691068f" }
+
+[[targets.packages]]
+package = "jsonlite"
+version = "2.0.0"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = []
+sources = ["https://p3m.dev/cran/2025-03-28/bin/macosx/sonoma-arm64/contrib/4.6/jsonlite_2.0.0.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/jsonlite_2.0.0-38c76850.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "75eb910c82b350ec33f094779da0f87bff154c232e4ae39c9896a9b89f3ac82d" }
+
+[[targets.packages]]
+package = "R6"
+version = "2.6.1"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = []
+sources = ["https://p3m.dev/cran/2025-02-15/bin/macosx/sonoma-arm64/contrib/4.6/R6_2.6.1.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/R6_2.6.1-6a2d2539.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "59c6eba8b1b912eb7e104f65053235604be853425ee67c152ac4e86a1f2073b4" }
+
+[[targets.packages]]
+package = "vctrs"
+version = "0.7.3"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = [
+    "cli",
+    "glue",
+    "lifecycle",
+    "rlang",
+]
+sources = ["https://p3m.dev/cran/2026-04-12/bin/macosx/sonoma-arm64/contrib/4.6/vctrs_0.7.3.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/vctrs_0.7.3-fd6ec28d.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "b45078413e06ac624dddb7221a3a43908b405c8abec09822cb86638d30b0435b" }
+
+[[targets.packages]]
+package = "magrittr"
+version = "2.0.5"
+binary = true
+platform = "aarch64-apple-darwin"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-04-05/bin/macosx/sonoma-arm64/contrib/4.6/magrittr_2.0.5.tgz"]
+target = "bin/macosx/sonoma-arm64/4.6/magrittr_2.0.5-0995a92c.tgz"
+groups = ["main"]
+metadata = { RemoteHash = "3f5b5b1d4e6d12807a95c50b6c88cb1d8af2c5eb5213f08bfe58f278eca2ed23" }
 
 [[targets]]
 r_version = "4.6.1"
 platform = "source"
-direct_dependencies = []
 bioc-version = "3.23"
-packages = []
+
+[[targets.direct_dependencies]]
+name = "gha"
+constraint = "*"
+
+[[targets.direct_dependencies]]
+name = "httr2"
+constraint = "*"
+
+[[targets.direct_dependencies]]
+name = "jsonlite"
+constraint = "*"
+
+[[targets.direct_dependencies]]
+name = "nanoparquet"
+constraint = ">= 0.3.1"
+
+[[targets.packages]]
+package = "openssl"
+version = "2.6.0"
+binary = false
+platform = "source"
+dependencies = ["askpass"]
+sources = ["https://p3m.dev/cran/2026-11-18/src/contrib/openssl_2.6.0.tar.gz"]
+target = "src/openssl_2.6.0-dc1b58d2.tar.gz"
+groups = ["main"]
+system_requirements = "OpenSSL >= 1.0.2"
+metadata = { RemoteHash = "5c94c361bca1aece2ba88518042617fd501dc8e5e3da72503a3cef3251cee1a8" }
+
+[[targets.packages]]
+package = "gha"
+version = "0.0.0.9000"
+binary = false
+platform = "source"
+dependencies = [
+    "rlang",
+    "glue",
+]
+sources = ["git+https://github.com/r-lib/gha.git#commit=def58a70c6698cdade0ad8b2c8e8a95836973834"]
+target = "git/github/r-lib/gha/def58a70c6698cdade0ad8b2c8e8a95836973834"
+groups = ["main"]
+metadata = { RemoteHost = "github.com", RemoteRepo = "r-lib/gha", RemoteSha = "def58a70c6698cdade0ad8b2c8e8a95836973834", RemoteType = "github", RemoteUrl = "https://github.com/r-lib/gha.git", RemoteUsername = "r-lib" }
+
+[[targets.packages]]
+package = "glue"
+version = "1.8.1"
+binary = false
+platform = "source"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-04-18/src/contrib/glue_1.8.1.tar.gz"]
+target = "src/glue_1.8.1-c40aadfc.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "1c55905d3efc3d5c199ceb0bd12218e97f0d4c64df6038ff41ecef415478a122" }
+
+[[targets.packages]]
+package = "withr"
+version = "3.0.3"
+binary = false
+platform = "source"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-06-20/src/contrib/withr_3.0.3.tar.gz"]
+target = "src/withr_3.0.3-937174ff.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "d86c6454164fc85678bfc85e2a6cce42f7461d45fa9a87de71f376e7956c991e" }
+
+[[targets.packages]]
+package = "cli"
+version = "3.6.6"
+binary = false
+platform = "source"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-04-10/src/contrib/cli_3.6.6.tar.gz"]
+target = "src/cli_3.6.6-20e4b277.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "b2b58d6dd82f5798b335e39c00591686a01fd3e94399ef898e146173e36f18f9" }
+
+[[targets.packages]]
+package = "askpass"
+version = "1.2.1"
+binary = false
+platform = "source"
+dependencies = ["sys"]
+sources = ["https://p3m.dev/cran/2024-10-05/src/contrib/askpass_1.2.1.tar.gz"]
+target = "src/askpass_1.2.1-8ea2713a.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "6c2106a74c44a748f2cea795d9686e27a0058a90debcfd8558b62b06aec0c7dd" }
+
+[[targets.packages]]
+package = "rlang"
+version = "1.3.0"
+binary = false
+platform = "source"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-07-06/src/contrib/rlang_1.3.0.tar.gz"]
+target = "src/rlang_1.3.0-cd54cc8f.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "80aa537d49e72265f443a15e8936128af583caa5e572086518b503cbf064279c" }
+
+[[targets.packages]]
+package = "httr2"
+version = "1.3.0"
+binary = false
+platform = "source"
+dependencies = [
+    "openssl",
+    "glue",
+    "curl",
+    "lifecycle",
+    "withr",
+    "cli",
+    "R6",
+    "rlang",
+    "magrittr",
+    "vctrs",
+]
+sources = ["https://p3m.dev/cran/2026-07-14/src/contrib/httr2_1.3.0.tar.gz"]
+target = "src/httr2_1.3.0-6448916c.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "031990311482479da4bb910369606c73bb2b2456b8b8c1ab877ad8fbb0703c75" }
+
+[[targets.packages]]
+package = "sys"
+version = "3.4.3"
+binary = false
+platform = "source"
+dependencies = []
+sources = ["https://p3m.dev/cran/2024-10-05/src/contrib/sys_3.4.3.tar.gz"]
+target = "src/sys_3.4.3-0a5e210c.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "051e7332e3074db826efef9059067721864f9d70adc55bbcae3a72e5ae83913a" }
+
+[[targets.packages]]
+package = "nanoparquet"
+version = "0.5.2"
+binary = false
+platform = "source"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-09-17/src/contrib/nanoparquet_0.5.2.tar.gz"]
+target = "src/nanoparquet_0.5.2-1b7b2120.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "c9a462cf175f88a02c507e9b53a0c41be0a9c27cd71b3e7cddc61858541094b0" }
+
+[[targets.packages]]
+package = "curl"
+version = "8.2.0"
+binary = false
+platform = "source"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-11-24/src/contrib/curl_8.2.0.tar.gz"]
+target = "src/curl_8.2.0-212aa891.tar.gz"
+groups = ["main"]
+system_requirements = "libcurl (>= 7.73): libcurl-devel (rpm) or libcurl4-openssl-dev (deb)"
+metadata = { RemoteHash = "9e62dcbb9b9f2a3b1e0df798ce1de83e7c3d05c52d77fa0afa1b0d780691068f" }
+
+[[targets.packages]]
+package = "lifecycle"
+version = "1.0.5"
+binary = false
+platform = "source"
+dependencies = [
+    "rlang",
+    "cli",
+]
+sources = ["https://p3m.dev/cran/2026-01-09/src/contrib/lifecycle_1.0.5.tar.gz"]
+target = "src/lifecycle_1.0.5-fbf429a7.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "61841e3e6edba056a88355a3f1d6698ab8d5d9cb3c05f2af0ec5a44ab516f8ee" }
+
+[[targets.packages]]
+package = "jsonlite"
+version = "2.0.0"
+binary = false
+platform = "source"
+dependencies = []
+sources = ["https://p3m.dev/cran/2025-03-28/src/contrib/jsonlite_2.0.0.tar.gz"]
+target = "src/jsonlite_2.0.0-38c76850.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "75eb910c82b350ec33f094779da0f87bff154c232e4ae39c9896a9b89f3ac82d" }
+
+[[targets.packages]]
+package = "R6"
+version = "2.6.1"
+binary = false
+platform = "source"
+dependencies = []
+sources = ["https://p3m.dev/cran/2025-02-15/src/contrib/R6_2.6.1.tar.gz"]
+target = "src/R6_2.6.1-6a2d2539.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "59c6eba8b1b912eb7e104f65053235604be853425ee67c152ac4e86a1f2073b4" }
+
+[[targets.packages]]
+package = "vctrs"
+version = "0.7.3"
+binary = false
+platform = "source"
+dependencies = [
+    "cli",
+    "glue",
+    "lifecycle",
+    "rlang",
+]
+sources = ["https://p3m.dev/cran/2026-04-12/src/contrib/vctrs_0.7.3.tar.gz"]
+target = "src/vctrs_0.7.3-fd6ec28d.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "b45078413e06ac624dddb7221a3a43908b405c8abec09822cb86638d30b0435b" }
+
+[[targets.packages]]
+package = "magrittr"
+version = "2.0.5"
+binary = false
+platform = "source"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-04-05/src/contrib/magrittr_2.0.5.tar.gz"]
+target = "src/magrittr_2.0.5-0995a92c.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "3f5b5b1d4e6d12807a95c50b6c88cb1d8af2c5eb5213f08bfe58f278eca2ed23" }
 
 [[targets]]
 r_version = "4.6.1"
 platform = "x86_64-unknown-linux-gnu"
-direct_dependencies = []
 bioc-version = "3.23"
-packages = []
+
+[[targets.direct_dependencies]]
+name = "gha"
+constraint = "*"
+
+[[targets.direct_dependencies]]
+name = "httr2"
+constraint = "*"
+
+[[targets.direct_dependencies]]
+name = "jsonlite"
+constraint = "*"
+
+[[targets.direct_dependencies]]
+name = "nanoparquet"
+constraint = ">= 0.3.1"
+
+[[targets.packages]]
+package = "openssl"
+version = "2.6.0"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = ["askpass"]
+sources = ["https://p3m.dev/cran/2026-11-18/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/openssl_2.6.0.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/openssl_2.6.0-dc1b58d2.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "5c94c361bca1aece2ba88518042617fd501dc8e5e3da72503a3cef3251cee1a8" }
+
+[[targets.packages]]
+package = "gha"
+version = "0.0.0.9000"
+binary = false
+platform = "source"
+dependencies = [
+    "rlang",
+    "glue",
+]
+sources = ["git+https://github.com/r-lib/gha.git#commit=def58a70c6698cdade0ad8b2c8e8a95836973834"]
+target = "git/github/r-lib/gha/def58a70c6698cdade0ad8b2c8e8a95836973834"
+groups = ["main"]
+metadata = { RemoteHost = "github.com", RemoteRepo = "r-lib/gha", RemoteSha = "def58a70c6698cdade0ad8b2c8e8a95836973834", RemoteType = "github", RemoteUrl = "https://github.com/r-lib/gha.git", RemoteUsername = "r-lib" }
+
+[[targets.packages]]
+package = "glue"
+version = "1.8.1"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-04-18/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/glue_1.8.1.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/glue_1.8.1-c40aadfc.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "1c55905d3efc3d5c199ceb0bd12218e97f0d4c64df6038ff41ecef415478a122" }
+
+[[targets.packages]]
+package = "withr"
+version = "3.0.3"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-06-20/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/withr_3.0.3.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/withr_3.0.3-937174ff.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "d86c6454164fc85678bfc85e2a6cce42f7461d45fa9a87de71f376e7956c991e" }
+
+[[targets.packages]]
+package = "cli"
+version = "3.6.6"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-04-10/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/cli_3.6.6.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/cli_3.6.6-20e4b277.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "b2b58d6dd82f5798b335e39c00591686a01fd3e94399ef898e146173e36f18f9" }
+
+[[targets.packages]]
+package = "askpass"
+version = "1.2.1"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = ["sys"]
+sources = ["https://p3m.dev/cran/2024-10-05/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/askpass_1.2.1.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/askpass_1.2.1-8ea2713a.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "6c2106a74c44a748f2cea795d9686e27a0058a90debcfd8558b62b06aec0c7dd" }
+
+[[targets.packages]]
+package = "rlang"
+version = "1.3.0"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-07-06/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/rlang_1.3.0.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/rlang_1.3.0-cd54cc8f.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "80aa537d49e72265f443a15e8936128af583caa5e572086518b503cbf064279c" }
+
+[[targets.packages]]
+package = "httr2"
+version = "1.3.0"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = [
+    "openssl",
+    "glue",
+    "curl",
+    "lifecycle",
+    "withr",
+    "cli",
+    "R6",
+    "rlang",
+    "magrittr",
+    "vctrs",
+]
+sources = ["https://p3m.dev/cran/2026-07-14/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/httr2_1.3.0.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/httr2_1.3.0-6448916c.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "031990311482479da4bb910369606c73bb2b2456b8b8c1ab877ad8fbb0703c75" }
+
+[[targets.packages]]
+package = "sys"
+version = "3.4.3"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = []
+sources = ["https://p3m.dev/cran/2024-10-05/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/sys_3.4.3.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/sys_3.4.3-0a5e210c.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "051e7332e3074db826efef9059067721864f9d70adc55bbcae3a72e5ae83913a" }
+
+[[targets.packages]]
+package = "nanoparquet"
+version = "0.5.2"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-09-17/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/nanoparquet_0.5.2.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/nanoparquet_0.5.2-1b7b2120.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "c9a462cf175f88a02c507e9b53a0c41be0a9c27cd71b3e7cddc61858541094b0" }
+
+[[targets.packages]]
+package = "lifecycle"
+version = "1.0.5"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = [
+    "rlang",
+    "cli",
+]
+sources = ["https://p3m.dev/cran/2026-01-09/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/lifecycle_1.0.5.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/lifecycle_1.0.5-fbf429a7.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "61841e3e6edba056a88355a3f1d6698ab8d5d9cb3c05f2af0ec5a44ab516f8ee" }
+
+[[targets.packages]]
+package = "curl"
+version = "8.2.0"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-11-24/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/curl_8.2.0.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/curl_8.2.0-212aa891.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "9e62dcbb9b9f2a3b1e0df798ce1de83e7c3d05c52d77fa0afa1b0d780691068f" }
+
+[[targets.packages]]
+package = "jsonlite"
+version = "2.0.0"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = []
+sources = ["https://p3m.dev/cran/2025-03-28/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/jsonlite_2.0.0.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/jsonlite_2.0.0-38c76850.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "75eb910c82b350ec33f094779da0f87bff154c232e4ae39c9896a9b89f3ac82d" }
+
+[[targets.packages]]
+package = "R6"
+version = "2.6.1"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = []
+sources = ["https://p3m.dev/cran/2025-02-15/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/R6_2.6.1.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/R6_2.6.1-6a2d2539.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "59c6eba8b1b912eb7e104f65053235604be853425ee67c152ac4e86a1f2073b4" }
+
+[[targets.packages]]
+package = "vctrs"
+version = "0.7.3"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = [
+    "cli",
+    "glue",
+    "lifecycle",
+    "rlang",
+]
+sources = ["https://p3m.dev/cran/2026-04-12/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/vctrs_0.7.3.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/vctrs_0.7.3-fd6ec28d.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "b45078413e06ac624dddb7221a3a43908b405c8abec09822cb86638d30b0435b" }
+
+[[targets.packages]]
+package = "magrittr"
+version = "2.0.5"
+binary = true
+platform = "x86_64-unknown-linux-gnu"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-04-05/bin/linux/manylinux_2_28-x86_64/4.6/src/contrib/magrittr_2.0.5.tar.gz"]
+target = "bin/linux/manylinux_2_28-x86_64/4.6/magrittr_2.0.5-0995a92c.tar.gz"
+groups = ["main"]
+metadata = { RemoteHash = "3f5b5b1d4e6d12807a95c50b6c88cb1d8af2c5eb5213f08bfe58f278eca2ed23" }
 
 [[targets]]
 r_version = "4.6.1"
 platform = "x86_64-w64-mingw32"
-direct_dependencies = []
 bioc-version = "3.23"
-packages = []
+
+[[targets.direct_dependencies]]
+name = "gha"
+constraint = "*"
+
+[[targets.direct_dependencies]]
+name = "httr2"
+constraint = "*"
+
+[[targets.direct_dependencies]]
+name = "jsonlite"
+constraint = "*"
+
+[[targets.direct_dependencies]]
+name = "nanoparquet"
+constraint = ">= 0.3.1"
+
+[[targets.packages]]
+package = "openssl"
+version = "2.6.0"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = ["askpass"]
+sources = ["https://p3m.dev/cran/2026-11-18/bin/windows/contrib/4.6/openssl_2.6.0.zip"]
+target = "bin/windows/4.6/openssl_2.6.0-dc1b58d2.zip"
+groups = ["main"]
+metadata = { RemoteHash = "5c94c361bca1aece2ba88518042617fd501dc8e5e3da72503a3cef3251cee1a8" }
+
+[[targets.packages]]
+package = "gha"
+version = "0.0.0.9000"
+binary = false
+platform = "source"
+dependencies = [
+    "rlang",
+    "glue",
+]
+sources = ["git+https://github.com/r-lib/gha.git#commit=def58a70c6698cdade0ad8b2c8e8a95836973834"]
+target = "git/github/r-lib/gha/def58a70c6698cdade0ad8b2c8e8a95836973834"
+groups = ["main"]
+metadata = { RemoteHost = "github.com", RemoteRepo = "r-lib/gha", RemoteSha = "def58a70c6698cdade0ad8b2c8e8a95836973834", RemoteType = "github", RemoteUrl = "https://github.com/r-lib/gha.git", RemoteUsername = "r-lib" }
+
+[[targets.packages]]
+package = "glue"
+version = "1.8.1"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-04-18/bin/windows/contrib/4.6/glue_1.8.1.zip"]
+target = "bin/windows/4.6/glue_1.8.1-c40aadfc.zip"
+groups = ["main"]
+metadata = { RemoteHash = "1c55905d3efc3d5c199ceb0bd12218e97f0d4c64df6038ff41ecef415478a122" }
+
+[[targets.packages]]
+package = "withr"
+version = "3.0.3"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-06-20/bin/windows/contrib/4.6/withr_3.0.3.zip"]
+target = "bin/windows/4.6/withr_3.0.3-937174ff.zip"
+groups = ["main"]
+metadata = { RemoteHash = "d86c6454164fc85678bfc85e2a6cce42f7461d45fa9a87de71f376e7956c991e" }
+
+[[targets.packages]]
+package = "cli"
+version = "3.6.6"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-04-10/bin/windows/contrib/4.6/cli_3.6.6.zip"]
+target = "bin/windows/4.6/cli_3.6.6-20e4b277.zip"
+groups = ["main"]
+metadata = { RemoteHash = "b2b58d6dd82f5798b335e39c00591686a01fd3e94399ef898e146173e36f18f9" }
+
+[[targets.packages]]
+package = "askpass"
+version = "1.2.1"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = ["sys"]
+sources = ["https://p3m.dev/cran/2024-10-05/bin/windows/contrib/4.6/askpass_1.2.1.zip"]
+target = "bin/windows/4.6/askpass_1.2.1-8ea2713a.zip"
+groups = ["main"]
+metadata = { RemoteHash = "6c2106a74c44a748f2cea795d9686e27a0058a90debcfd8558b62b06aec0c7dd" }
+
+[[targets.packages]]
+package = "rlang"
+version = "1.3.0"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-07-06/bin/windows/contrib/4.6/rlang_1.3.0.zip"]
+target = "bin/windows/4.6/rlang_1.3.0-cd54cc8f.zip"
+groups = ["main"]
+metadata = { RemoteHash = "80aa537d49e72265f443a15e8936128af583caa5e572086518b503cbf064279c" }
+
+[[targets.packages]]
+package = "httr2"
+version = "1.3.0"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = [
+    "openssl",
+    "glue",
+    "curl",
+    "lifecycle",
+    "withr",
+    "cli",
+    "R6",
+    "rlang",
+    "magrittr",
+    "vctrs",
+]
+sources = ["https://p3m.dev/cran/2026-07-14/bin/windows/contrib/4.6/httr2_1.3.0.zip"]
+target = "bin/windows/4.6/httr2_1.3.0-6448916c.zip"
+groups = ["main"]
+metadata = { RemoteHash = "031990311482479da4bb910369606c73bb2b2456b8b8c1ab877ad8fbb0703c75" }
+
+[[targets.packages]]
+package = "sys"
+version = "3.4.3"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = []
+sources = ["https://p3m.dev/cran/2024-10-05/bin/windows/contrib/4.6/sys_3.4.3.zip"]
+target = "bin/windows/4.6/sys_3.4.3-0a5e210c.zip"
+groups = ["main"]
+metadata = { RemoteHash = "051e7332e3074db826efef9059067721864f9d70adc55bbcae3a72e5ae83913a" }
+
+[[targets.packages]]
+package = "nanoparquet"
+version = "0.5.2"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-09-17/bin/windows/contrib/4.6/nanoparquet_0.5.2.zip"]
+target = "bin/windows/4.6/nanoparquet_0.5.2-1b7b2120.zip"
+groups = ["main"]
+metadata = { RemoteHash = "c9a462cf175f88a02c507e9b53a0c41be0a9c27cd71b3e7cddc61858541094b0" }
+
+[[targets.packages]]
+package = "lifecycle"
+version = "1.0.5"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = [
+    "rlang",
+    "cli",
+]
+sources = ["https://p3m.dev/cran/2026-01-09/bin/windows/contrib/4.6/lifecycle_1.0.5.zip"]
+target = "bin/windows/4.6/lifecycle_1.0.5-fbf429a7.zip"
+groups = ["main"]
+metadata = { RemoteHash = "61841e3e6edba056a88355a3f1d6698ab8d5d9cb3c05f2af0ec5a44ab516f8ee" }
+
+[[targets.packages]]
+package = "curl"
+version = "8.2.0"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-11-24/bin/windows/contrib/4.6/curl_8.2.0.zip"]
+target = "bin/windows/4.6/curl_8.2.0-212aa891.zip"
+groups = ["main"]
+metadata = { RemoteHash = "9e62dcbb9b9f2a3b1e0df798ce1de83e7c3d05c52d77fa0afa1b0d780691068f" }
+
+[[targets.packages]]
+package = "jsonlite"
+version = "2.0.0"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = []
+sources = ["https://p3m.dev/cran/2025-03-28/bin/windows/contrib/4.6/jsonlite_2.0.0.zip"]
+target = "bin/windows/4.6/jsonlite_2.0.0-38c76850.zip"
+groups = ["main"]
+metadata = { RemoteHash = "75eb910c82b350ec33f094779da0f87bff154c232e4ae39c9896a9b89f3ac82d" }
+
+[[targets.packages]]
+package = "R6"
+version = "2.6.1"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = []
+sources = ["https://p3m.dev/cran/2025-02-15/bin/windows/contrib/4.6/R6_2.6.1.zip"]
+target = "bin/windows/4.6/R6_2.6.1-6a2d2539.zip"
+groups = ["main"]
+metadata = { RemoteHash = "59c6eba8b1b912eb7e104f65053235604be853425ee67c152ac4e86a1f2073b4" }
+
+[[targets.packages]]
+package = "vctrs"
+version = "0.7.3"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = [
+    "cli",
+    "glue",
+    "lifecycle",
+    "rlang",
+]
+sources = ["https://p3m.dev/cran/2026-04-12/bin/windows/contrib/4.6/vctrs_0.7.3.zip"]
+target = "bin/windows/4.6/vctrs_0.7.3-fd6ec28d.zip"
+groups = ["main"]
+metadata = { RemoteHash = "b45078413e06ac624dddb7221a3a43908b405c8abec09822cb86638d30b0435b" }
+
+[[targets.packages]]
+package = "magrittr"
+version = "2.0.5"
+binary = true
+platform = "x86_64-w64-mingw32"
+dependencies = []
+sources = ["https://p3m.dev/cran/2026-04-05/bin/windows/contrib/4.6/magrittr_2.0.5.zip"]
+target = "bin/windows/4.6/magrittr_2.0.5-0995a92c.zip"
+groups = ["main"]
+metadata = { RemoteHash = "3f5b5b1d4e6d12807a95c50b6c88cb1d8af2c5eb5213f08bfe58f278eca2ed23" }
