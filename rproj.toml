@@ -1,0 +1,7 @@
+[project]
+name = "iah-wait-time"
+version = "0.1.0"
+type = "project"
+
+[dependencies]
+R = ">= 4.6"

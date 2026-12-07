@@ -33,7 +33,7 @@ jobs:
       - uses: r-lib/setup-rig@v1
 
       - name: Install R packages
-        run: rig pkg install --no-install-self .
+        run: rig proj sync
 
       - name: Scrape
         run: Rscript 1-scrape.R
